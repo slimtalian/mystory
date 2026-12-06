@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} — {{ site.author | escape }}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="stylesheet" href="{{ '/assets/css/story.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#paper">Skip to the paper</a>
+<header class="masthead wrap">
+<a class="brand" href="{{ '/' | relative_url }}">MY IT STORY<span>A personal perspective</span></a>
+<nav aria-label="Main navigation"><a href="#paper">Read the paper</a><a href="https://github.com/slimtalian">GitHub</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="wrap hero-inner">
+<div><p class="eyebrow">Information technology / A personal journey</p>
+<h1>{{ page.title | escape }}<span>{{ page.subtitle | escape }}</span></h1>
+<p class="lede">{{ site.description | escape }}</p>
+<a class="button" href="#introduction">Begin reading</a>
+</div>
+<div class="motif" aria-hidden="true"><span class="motif-label">Always learning</span><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="core">IT</div><span class="motif-bottom">Curiosity · Understanding · Practice</span></div>
+</div>
+<div class="wrap byline"><span>By {{ site.author | escape }}</span><span>{{ page.status | escape }}</span></div>
+</section>
+<div class="wrap reading-layout">
+<aside>
+<nav class="contents" aria-label="Paper sections">
+<p class="eyebrow">In this paper</p>
+<a href="#introduction">Introduction</a>
+<a href="#beginnings">Where it began</a>
+<a href="#foundations">The foundations</a>
+<a href="#connections">A connected world</a>
+<a href="#responsibility">Responsibility</a>
+<a href="#practice">Learning in practice</a>
+<a href="#next">What comes next</a>
+<a href="#sources">Sources</a>
+</nav>
+</aside>
+<article id="paper" tabindex="-1">{{ content }}</article>
+</div>
+</main>
+<footer class="wrap footer"><p>My IT Story <span>Written with curiosity. Built on learning.</span></p><a href="#">Back to top</a></footer>
+</body>
+</html>
+

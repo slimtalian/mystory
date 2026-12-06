@@ -1,0 +1,12 @@
+title: My IT Story
+description: A personal journey through information technology, its foundations, and the responsibilities that come with it.
+url: "https://slimtalian.github.io"
+baseurl: "/mystory"
+theme: minima
+author: slimtalian
+markdown: kramdown
+exclude:
+  - EDITING.md
+  - Gemfile
+  - Gemfile.lock
+
