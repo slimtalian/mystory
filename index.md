@@ -17,7 +17,6 @@ This paper follows my journey through information technology and my exploration 
 ## Where it began
 {: #beginnings }
 
-*Writing prompt: Describe the moment, problem, or experience that first drew you toward IT. What did you understand then, and what questions did you carry forward?*
 
 <!-- Replace this prompt with your opening paragraphs. Start with a specific memory. -->
 
