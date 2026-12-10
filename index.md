@@ -16,27 +16,32 @@ This paper follows my journey through information technology and my exploration 
 
 ## Where it began
 {: #beginnings }
+  I went from knowing the basics of a computer, with some computer classes in public school, and watching my father. Eventually I started really getting my hands on and solving problems (mainly so I can get my game to work). It evolved though, it went from traversing the file directory, and package management for mods and projects for school. Then as I got older, I set local servers up for my brothers and I to play Minecraft with me. Also I came from a strict family and my father knew his way around tech. Locked me up good too, no explicit music, email to download games, cannot keep the phone in my room over night. Basic security measures when you have a curious child, but torture for the child.
+
 
 
 <!-- Replace this prompt with your opening paragraphs. Start with a specific memory. -->
 
 ## Learning the foundations
 {: #foundations }
+The foundations of IT as a autodidact is slightly stressful but highly rewarding. It becomes especially intimidating when working on a home network because getting a virus can not only affect me, but my family. I have then learned, that learning has a cost, and to cost everyone for your own learning, is selfish(if you are aware). Whether I am spinning up a VM to test a setting before doing it to personal equipment, or using a test router to test subnetting and firewall rules, through awareness and self training I established procedures that leave my family out of the loop, allowing me to break things without disrupting everyone else. Then implementing the working result. I am not afraid to learn. I am now aware of the tradeoffs, and learn much more strategically.
 
+Also, sort of in the same context. I was enthrauled with the idea of having my own private everything. If I opened ports on every single one of those machines without understanding what I was doing, like enabling UPnP, I can open many holes in my network. I am aware of Tailscale and its pros, but I have been starting with openvpn in pfsense to learn the fundamentals. I use that to open one port 1194 or 5 and pass a firewall rule from the main router to my firewall allowing me to connect to my network from anywhere, keeping my private cloud private, and evaporating the holes concentrating down to one.
 *Writing prompt: Explain the concepts that helped technology begin to make sense. Connect a concrete learning experience to hardware, operating systems, networking, or another foundation.*
 
 ### A lesson that stayed with me
+I definitely over-think and create scenarios in my head that are probably not likely. I think it is has been a huge learning experience. I think stress management is important and there is a way to be safe, protective, and not have to revolve your mind around security. 
 
 *Describe one concept in your own words. Include what you initially misunderstood and what changed your understanding.*
 
 ## Understanding a connected world
 {: #connections }
-
+I believe that censorship is not something the government has responsibility over, but it is rather the individual/consumers responsibility to manage exposure to content. Our government, by source documents, is anti-censorship. So the government cannot censor speech or media unless obscene. "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances." - Amendment 1, The United States Constitution.(https://www.archives.gov/founding-docs/bill-of-rights-transcript#toc-amendment-i-2) I am not here to argue the ethics, just expressing the mere circumstances that we live under as a society. I can't force someone to stop advertising, I have to take the right precautions to protect the mind of myself or my family against advertising.
 *Writing prompt: Explore how the internet's infrastructure developed and how its parts work together. Connect your research to your own learning, and cite sources for historical or technical claims.*
 
 ## Technology and responsibility
 {: #responsibility }
-
+Taking the right steps to become secure in the most basic ways reduces your chances of getting hacked, and adds some breathing room. It doesn't erase chances, but that goon down the road that checks if your using the factory given password it out of luck.
 *Writing prompt: Discuss the relationship between technology, security, privacy, law, and regulation. Choose a specific example and distinguish your interpretation from what the source actually says.*
 
 ## Putting learning into practice
