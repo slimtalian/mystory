@@ -16,7 +16,7 @@ This paper follows my journey through information technology and my exploration 
 
 ## Where it began
 {: #beginnings }
-  I went from knowing the basics of a computer, with some computer classes in public school, and watching my father. Eventually I started really getting my hands on and solving problems (mainly so I can get my game to work). It evolved though, it went from traversing the file directory, and package management for mods and projects for school. Then as I got older, I set local servers up for my brothers and I to play Minecraft with me. Also I came from a strict family and my father knew his way around tech. Locked me up good too, no explicit music, email to download games, cannot keep the phone in my room over night. Basic security measures when you have a curious child, but torture for the child.
+  I went from knowing the basics of a computer, with some computer classes in public school, and watching my father to eventually starting to really get my hands on solving problems (mainly so I can get my game to work). It evolved though, it went from traversing the file directory, and package management for mods and projects for school. Then as I got older, I set local servers up for my brothers and I to play Minecraft with me. Also I came from a strict family and my father knew his way around tech. Locked me up good too, no explicit music, email to download games, cannot keep the phone in my room over night. Basic security measures when you have a curious child, but torture for the child.
 
 
 
